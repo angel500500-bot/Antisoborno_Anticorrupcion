@@ -1,0 +1,38 @@
+CARPETA DE AUDIOS
+=================
+
+Coloca aquí los audios grabados en formato MP3 con el nombre EXACTO indicado.
+Si un archivo no existe, el curso usa automáticamente la voz del sistema con el mismo guion.
+Para sincronizar los bloques con un MP3 grabado, registra los segundos en js/sync-times.js.
+En la consola del navegador, listaAudios() muestra cada archivo con su guion.
+
+01-bienvenida.mp3   (pantalla 1)
+02-que-aprenderemos.mp3   (pantalla 2)
+03-que-es-corrupcion.mp3   (pantalla 3)
+04-que-es-soborno.mp3   (pantalla 4)
+05-diferencia.mp3   (pantalla 5)
+06-por-que-prevenir.mp3   (pantalla 6)
+07-compromiso.mp3   (pantalla 7)
+08-a-quienes.mp3   (pantalla 8)
+09-ventaja-indebida.mp3   (pantalla 9)
+10-regalos-atenciones.mp3   (pantalla 10)
+11-conflictos-interes.mp3   (pantalla 11)
+12-situaciones.mp3   (pantalla 12)
+13-pagos-documentos.mp3   (pantalla 13)
+14-senales-alerta.mp3   (pantalla 14)
+15-que-hacer.mp3   (pantalla 15)
+16-que-comunicar.mp3   (pantalla 16)
+17-consecuencias.mp3   (pantalla 17)
+18-comprobemos.mp3   (pantalla 18)
+19-consigna.mp3   (pantalla 19)
+19-correcta.mp3   (pantalla 19)
+19-incorrecta.mp3   (pantalla 19)
+20-consigna.mp3   (pantalla 20)
+20-correcta.mp3   (pantalla 20)
+20-incorrecta.mp3   (pantalla 20)
+21-consigna.mp3   (pantalla 21)
+21-correcta.mp3   (pantalla 21)
+21-incorrecta.mp3   (pantalla 21)
+22-cinco-reglas.mp3   (pantalla 22)
+23-normas.mp3   (pantalla 23)
+24-cierre.mp3   (pantalla 24)
