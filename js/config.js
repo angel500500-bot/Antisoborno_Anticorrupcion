@@ -15,7 +15,7 @@
 var WEB = true;
 /* Código de confirmación de la versión web (cifrado para que no se lea a simple vista). */
 var WEB_K = [3,32,41,93,70,79,178,216,221,219];
-var RESTRICT = true;
+var RESTRICT = false;
 
 var COURSE = {
   titulo: "Política de Antisoborno y Anticorrupción",

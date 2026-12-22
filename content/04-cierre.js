@@ -73,8 +73,9 @@ function certUrl() {
  *  SIN restricciones → siempre habilitado (versión de prueba). */
 function paintCert(sc) {
   sc = sc || scenes[SLIDES.length - 1]; if (!sc) return;
+  /* Versión web (sin restricciones): el código se muestra siempre en la pantalla final. */
+  if (WEB) { paintWebCode(sc, true); return; }
   var ok = !RESTRICT || completed || courseCompleteMet();
-  if (WEB) { paintWebCode(sc, ok); return; }
   $("[data-cert]", sc).disabled = !ok;
   $("[data-certnote]", sc).textContent = ok ? "Se abrirá en una pestaña nueva." :
     (RESTRICT ? "Disponible al completar todas las pantallas y escuchar este audio." : "");
@@ -103,5 +104,5 @@ function paintWebCode(sc, ok) {
   v.textContent = ok ? webCode() : "— — — — —"; $("[data-wc]", sc).classList.toggle("on", ok);
   $("[data-wcc]", sc).disabled = !ok;
   $("[data-wcn]", sc).textContent = ok ? "Envía este código para registrar que completaste la capacitación." :
-    "Disponible al completar todas las pantallas y escuchar este audio.";
+    "Disponible al revisar todas las pantallas y responder los casos.";
 }
